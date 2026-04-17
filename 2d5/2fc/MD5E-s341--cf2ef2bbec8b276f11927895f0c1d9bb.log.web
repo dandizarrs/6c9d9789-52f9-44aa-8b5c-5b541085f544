@@ -1,0 +1,4 @@
+1776406265s 1 https://dandiarchive.s3.amazonaws.com/zarr/6c9d9789-52f9-44aa-8b5c-5b541085f544/acquisition/vasculature_maps/vasmap_wf/.zarray?versionId=hKdmLb2OjFXZ_fDHjJckeJA6mRUq7Z9F
+1776406265s 1 https://api.dandiarchive.org/api/zarr/6c9d9789-52f9-44aa-8b5c-5b541085f544/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_wf%2F.zarray&download=true
+1776406265s 1 https://dandiarchive.s3.amazonaws.com/zarr/6c9d9789-52f9-44aa-8b5c-5b541085f544/acquisition/vasculature_maps/vasmap_wf_rotated/.zarray?versionId=mJ8d_BXlKwxxJrmsQPT7tnIQKRTOPBkO
+1776406265s 1 https://api.dandiarchive.org/api/zarr/6c9d9789-52f9-44aa-8b5c-5b541085f544/files?prefix=acquisition%2Fvasculature_maps%2Fvasmap_wf_rotated%2F.zarray&download=true
